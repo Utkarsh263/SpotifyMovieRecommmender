@@ -88,6 +88,5 @@ python model.py
 - Spotify Developer Account
 - Internet connection for API calls
 
-## License
 
-MIT License
+
